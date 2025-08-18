@@ -1,3 +1,8 @@
+# MONDO'S COMMENT
+
+This provides a fix in qa-breadcrumbs-widget.php to stop it from breaking user pages (by removing it from that page). Otherwise this is exactly the same as the original breadcrumb!
+
+
 # Question2Answer Breadcrumbs plugin
 
 A Question2Answer plugin which displays navigational breadcrumbs showing the path to the currently viewed page.
