@@ -36,10 +36,10 @@
     {
 
 
-        function allow_template( $template )
-        {
-            return ( $template != 'admin' );
-        }
+function allow_template( $template )
+{
+    return ( $template != 'admin' && $template != 'user' );
+}
 
         function allow_region( $region )
         {
